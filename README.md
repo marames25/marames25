@@ -258,23 +258,23 @@ A multi-agent AI assistant that investigates codebases, delegating work to speci
 
 <div align="center">
 
-### LAPTOP PRICE PREDICTION
+### TRAVIO
 
 </div>
 
-A regression study on laptop pricing: exploratory data analysis, feature engineering, and a comparison of multiple models to find the strongest predictor.
+An AI-assisted travel-planning backend: it validates trip requests with deterministic guardrails, fans planning out to parallel agents, and builds a day-by-day itinerary with costs and conflict detection.
 
-**Workflow**
+**Architecture**
 
-`EDA → Feature Engineering → Model Comparison`
+`FastAPI → LangGraph → Parallel Agents → PostgreSQL`
 
 **Technologies**
 
-`Python` `Scikit-learn` `Pandas` `Machine Learning`
+`Python` `FastAPI` `LangGraph` `PostgreSQL` `REST APIs`
 
 <div align="center">
 
-<a href="https://github.com/marames25/Laptop-Price-Prediction">
+<a href="https://github.com/marames25/Travio">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-FF3ED1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
