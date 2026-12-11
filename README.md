@@ -170,15 +170,11 @@ Currently, I'm focusing on strengthening my **backend development** skills while
 
 </div>
 
-An end-to-end computer vision pipeline for detecting passport MRZ regions, extracting text with OCR, parsing the fields, and validating the extracted data.
+An end-to-end computer vision pipeline that detects the passport MRZ region, recovers its text with OCR, then parses and validates the extracted data.
 
-**Pipeline**
+**Highlights**
 
 `Detection → OCR → Parsing → Validation`
-
-**Highlight**
-
-`93.75% end-to-end valid-result rate`
 
 **Technologies**
 
@@ -202,11 +198,11 @@ An end-to-end computer vision pipeline for detecting passport MRZ regions, extra
 
 </div>
 
-Intent classification for Egyptian Arabic call-centre utterances across **27 intents**, comparing a fine-tuned AraBERT model against few-shot prompting with an instruction-tuned LLM.
+Intent classification for Egyptian Arabic call-centre utterances across 27 intents, comparing fine-tuned AraBERT with few-shot prompting on a 7B LLM.
 
-**Approaches**
+**Highlights**
 
-`AraBERT Fine-tuning` `Few-Shot Prompting`
+`AraBERT Fine-tuning vs Few-Shot Prompting`
 
 **Technologies**
 
@@ -234,11 +230,11 @@ Intent classification for Egyptian Arabic call-centre utterances across **27 int
 
 </div>
 
-A multi-agent AI assistant that investigates codebases, delegating work to specialised code and test sub-agents behind input/output guardrails, middleware, and shared state.
+A multi-agent AI assistant that investigates codebases, delegating source and test analysis to specialised sub-agents behind guardrails and middleware.
 
-**Architecture**
+**Highlights**
 
-`Main Agent → Sub-Agents → Tools → Guardrails`
+`Main Agent → Sub-Agents → Guardrails`
 
 **Technologies**
 
@@ -262,11 +258,11 @@ A multi-agent AI assistant that investigates codebases, delegating work to speci
 
 </div>
 
-An AI-assisted travel-planning backend: it validates trip requests with deterministic guardrails, fans planning out to parallel agents, and builds a day-by-day itinerary with costs and conflict detection.
+An AI-assisted travel-planning backend that validates requests with deterministic guardrails, fans planning out to parallel agents, and builds day-by-day itineraries.
 
-**Architecture**
+**Highlights**
 
-`FastAPI → LangGraph → Parallel Agents → PostgreSQL`
+`FastAPI → LangGraph → Parallel Agents`
 
 **Technologies**
 
