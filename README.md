@@ -19,6 +19,10 @@
 <img src="https://img.shields.io/badge/LINKEDIN-FF3ED1?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
+<a href="mailto:maramesmaeil353@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-FF3ED1?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 </div>
 
 ---
@@ -145,22 +149,13 @@ Currently, I'm focusing on strengthening my **backend development** skills while
 
 <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logoColor=FF3ED1"/>
 
-### TOOLS
-
-<img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=FF3ED1"/>
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FF3ED1"/>
-<img src="https://img.shields.io/badge/GITHUB_ACTIONS-000000?style=for-the-badge&logo=githubactions&logoColor=FF3ED1"/>
-<img src="https://img.shields.io/badge/VS_CODE-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FF3ED1"/>
-<img src="https://img.shields.io/badge/INTELLIJ-000000?style=for-the-badge&logo=intellijidea&logoColor=FF3ED1"/>
-<img src="https://img.shields.io/badge/MAVEN-000000?style=for-the-badge&logo=apachemaven&logoColor=FF3ED1"/>
-
 </div>
 
 ---
 
 <div align="center">
 
-## FEATURED PROJECTS
+## PROJECTS
 
 </div>
 
@@ -175,15 +170,19 @@ Currently, I'm focusing on strengthening my **backend development** skills while
 
 </div>
 
-An end-to-end computer vision pipeline for detecting passport MRZ regions, extracting text with OCR, parsing the results, and validating the extracted fields.
+An end-to-end computer vision pipeline for detecting passport MRZ regions, extracting text with OCR, parsing the fields, and validating the extracted data.
 
 **Pipeline**
 
 `Detection → OCR → Parsing → Validation`
 
+**Highlight**
+
+`93.75% end-to-end valid-result rate`
+
 **Technologies**
 
-`Python` `YOLOv8` `EasyOCR` `Computer Vision`
+`Python` `YOLOv8` `PaddleOCR` `OpenCV`
 
 <div align="center">
 
@@ -199,19 +198,23 @@ An end-to-end computer vision pipeline for detecting passport MRZ regions, extra
 
 <div align="center">
 
-### STACKOVERFLOW AGENT
+### ARABIC INTENT CLASSIFICATION
 
 </div>
 
-An AI agent project built around LLMs, tools, data retrieval, and agent-based workflows.
+Intent classification for Egyptian Arabic call-centre utterances across **27 intents**, comparing a fine-tuned AraBERT model against few-shot prompting with an instruction-tuned LLM.
+
+**Approaches**
+
+`AraBERT Fine-tuning` `Few-Shot Prompting`
 
 **Technologies**
 
-`Python` `LangChain` `LLMs` `Tools`
+`Python` `AraBERT` `Transformers` `Qwen2.5` `NLP`
 
 <div align="center">
 
-<a href="https://github.com/marames25/stackoverflow-agent">
+<a href="https://github.com/marames25/Arabic-Intent-Classification">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-FF3ED1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -227,19 +230,23 @@ An AI agent project built around LLMs, tools, data retrieval, and agent-based wo
 
 <div align="center">
 
-### QURADAR
+### DEVELOPER INVESTIGATOR AGENT
 
 </div>
 
-A Java-based traffic violation management system focused on applying object-oriented programming and structured software design.
+A multi-agent AI assistant that investigates codebases, delegating work to specialised code and test sub-agents behind input/output guardrails, middleware, and shared state.
+
+**Architecture**
+
+`Main Agent → Sub-Agents → Tools → Guardrails`
 
 **Technologies**
 
-`Java` `OOP`
+`Python` `LLM Agents` `Multi-Agent` `Git` `Guardrails`
 
 <div align="center">
 
-<a href="https://github.com/marames25/QuRadar-Traffic-Violation-System">
+<a href="https://github.com/marames25/developer-investigator">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-FF3ED1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -251,19 +258,23 @@ A Java-based traffic violation management system focused on applying object-orie
 
 <div align="center">
 
-### CONTACT MANAGER
+### LAPTOP PRICE PREDICTION
 
 </div>
 
-An application for organizing, managing, and working with contact information.
+A regression study on laptop pricing: exploratory data analysis, feature engineering, and a comparison of multiple models to find the strongest predictor.
+
+**Workflow**
+
+`EDA → Feature Engineering → Model Comparison`
 
 **Technologies**
 
-`Programming` `Data Management`
+`Python` `Scikit-learn` `Pandas` `Machine Learning`
 
 <div align="center">
 
-<a href="https://github.com/marames25/Contact-Manager">
+<a href="https://github.com/marames25/Laptop-Price-Prediction">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-FF3ED1?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -274,16 +285,21 @@ An application for organizing, managing, and working with contact information.
 </tr>
 </table>
 
-### CURRENT FOCUS
+---
+
+<div align="center">
+
+## CURRENT FOCUS
 
 Deepening my backend development knowledge while continuing to explore AI and software quality.
 
-`Backend` `Testing` `AI`
+<br><br>
 
-</td>
+<img src="https://img.shields.io/badge/BACKEND-000000?style=for-the-badge&logoColor=FF3ED1"/>
+<img src="https://img.shields.io/badge/TESTING-000000?style=for-the-badge&logoColor=FF3ED1"/>
+<img src="https://img.shields.io/badge/AI-000000?style=for-the-badge&logoColor=FF3ED1"/>
 
-</tr>
-</table>
+</div>
 
 ---
 
@@ -361,6 +377,16 @@ Deepening my backend development knowledge while continuing to explore AI and so
 
 <a href="https://www.linkedin.com/in/maram-esmaeil/">
 <img src="https://img.shields.io/badge/LINKEDIN-FF3ED1?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:maramesmaeil353@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-FF3ED1?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br><br>
+
+<a href="mailto:maramesmaeil353@gmail.com">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=15&duration=3000&pause=1000&color=C8A2FF&center=true&vCenter=true&width=600&height=40&lines=maramesmaeil353%40gmail.com" />
 </a>
 
 <br><br>
